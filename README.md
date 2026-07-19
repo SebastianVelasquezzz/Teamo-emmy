@@ -1,2 +1,0 @@
-# Teamo-emmy
-TEAMOAMORCITOLINDO
